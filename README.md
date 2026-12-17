@@ -18,7 +18,7 @@ Human Resource Management · AI Adoption · Leadership · Employee Engagement
 
 I study how organizations adopt AI and how leadership and HR practices shape employee experiences. My work spans SMEs, higher education, and remote work in Bangladesh and Indonesia.
 
-**[8 published journal articles](PUBLICATIONS.md) · [2 accepted manuscripts](PUBLICATIONS.md#accepted-manuscripts)**
+**[8 published journal articles](PUBLICATIONS.md) · [3 accepted manuscripts](PUBLICATIONS.md#accepted-manuscripts)**
 
 [Featured work](#featured-work) · [Research agenda](#research-agenda) · [Methods](#methods) · [Academic service](#academic-service--recognition) · [Publication list](https://github.com/israfilmunna/israfilmunna/blob/main/PUBLICATIONS.md)
 
