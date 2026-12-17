@@ -20,7 +20,9 @@ The eight peer-reviewed journal articles listed in my CV, grouped by journal iss
 
 ## Accepted manuscripts
 
-Two manuscripts have been accepted for publication. They are not counted among the eight published articles. [See the accepted manuscripts on my academic website](https://israfilmunna.github.io/#accepted-manuscripts).
+Three manuscripts have been accepted for publication. They are not counted among the eight published articles. [See the accepted manuscripts on my academic website](https://israfilmunna.github.io/#accepted-manuscripts).
+
+- Munna, I. *From responsible AI governance to employee AI use integration: The mediating role of trust in AI and the boundary role of digital leadership in Indonesian universities.* [Journal of Organizations, Technology, and Entrepreneurship](https://www.acadlore.com/journals/jote). In production (pending layout).
 
 ## Conference presentation
 
