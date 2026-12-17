@@ -1,6 +1,7 @@
 # Israfil Munna
 
-**Management & digital leadership researcher · Organizational behavior · Responsible AI in HRM**
+**Management Researcher**  
+Human Resource Management · AI Adoption · Leadership · Employee Engagement
 
 <table>
   <tbody>
@@ -13,9 +14,11 @@
   </tbody>
 </table>
 
-[Israfil Munna on Instagram (@israfil_munna2026)](https://www.instagram.com/israfil_munna2026/)
+[Academic website](https://israfilmunna.github.io/) · [Academic CV](https://israfilmunna.github.io/#about) · [Instagram](https://www.instagram.com/israfil_munna2026/)
 
-I’m Israfil Munna, a management and digital leadership researcher. I study AI adoption at work, employee trust in AI-supported decisions, and how electronic human resource management (E-HRM) relates to employee engagement. My research focuses on small and medium-sized enterprises and higher education in Bangladesh and Indonesia.
+I study how organizations adopt AI and how leadership and HR practices shape employee experiences. My work spans SMEs, higher education, and remote work in Bangladesh and Indonesia.
+
+**[8 published journal articles](PUBLICATIONS.md) · [2 accepted manuscripts](PUBLICATIONS.md#accepted-manuscripts)**
 
 [Featured work](#featured-work) · [Research agenda](#research-agenda) · [Methods](#methods) · [Academic service](#academic-service--recognition) · [Publication list](https://github.com/israfilmunna/israfilmunna/blob/main/PUBLICATIONS.md)
 
@@ -26,9 +29,9 @@ I’m Israfil Munna, a management and digital leadership researcher. I study AI 
 Udin and I surveyed 210 employees and managers in Dhaka SMEs to examine whether employee digital readiness helps explain the association between digital leadership and AI adoption.  
 [*International Journal of Organizational Leadership* · Read the paper](https://ijol.cikd.ca/article_60896.html)
 
-### How does leadership shape whether remote employees speak up?
+### How does leadership shape trust in remote work?
 **Qualitative study · Indonesia**  
-My co-authors and I interviewed 48 employees about how they interpret supervisors’ behavior at a distance, and what those interactions mean for psychological safety and employee voice.  
+My co-authors and I interviewed 48 employees in Indonesia about remote leadership, trust, and psychological safety.  
 [*Journal of Engineering Management and Systems Engineering* · Read the paper](https://www.acadlore.com/article/JEMSE/2026_5_3/jemse050306)
 
 ### What do we know about leadership and human–AI collaboration?
@@ -45,9 +48,10 @@ This study examines whether perceived organizational support helps explain the l
 
 ## Research agenda
 
-1. **Digital leadership and AI readiness.** How do managers help employees develop the skills and confidence to use AI at work?
-2. **Responsible AI in HRM.** When do transparency and perceived fairness build trust in AI-supported HR decisions?
-3. **Human–AI collaboration.** How can employees use AI effectively while retaining autonomy and judgment?
+1. **Human Resource Management.** How do digital HR practices and organizational support shape employee experiences?
+2. **AI Adoption.** What helps employees feel ready to use AI, and how do they decide when to trust its recommendations?
+3. **Leadership.** How do leaders build trust and support judgment in remote and AI-enabled work?
+4. **Employee Engagement.** How do leadership and HR practices relate to engagement as work changes?
 
 ## Methods
 
@@ -68,4 +72,4 @@ This study examines whether perceived organizational support helps explain the l
 **Master of Management (Human Resource Management)** · Universitas Muhammadiyah Yogyakarta, Indonesia. Academic requirements completed with a full scholarship.  
 **BA (Hons), English Language and Literature** · Asian University of Bangladesh, Bangladesh
 
-I welcome conversations about doctoral research and collaboration on leadership, employee AI readiness, and responsible AI in organizations. [Connect on LinkedIn](https://www.linkedin.com/in/israfilmunna/).
+I welcome conversations about doctoral research and collaboration across these four areas. [Connect on LinkedIn](https://www.linkedin.com/in/israfilmunna/).
