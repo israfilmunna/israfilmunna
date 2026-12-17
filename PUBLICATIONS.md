@@ -18,6 +18,10 @@ The eight peer-reviewed journal articles listed in my CV, grouped by journal iss
 
 - Munna, I. [Understanding ChatGPT adoption among university students in Yogyakarta, Indonesia: An extended value-based adoption model using hybrid structural equation modeling and machine learning analysis](https://doi.org/10.56578/esm030402). *Education Science and Management, 3*(4), 219–230.
 
+## Accepted manuscripts
+
+Two manuscripts have been accepted for publication. They are not counted among the eight published articles. [See the accepted manuscripts on my academic website](https://israfilmunna.github.io/#accepted-manuscripts).
+
 ## Conference presentation
 
 - Munna, I., & Udin, U. (2025, December 13). *Transformational Leadership Effects on Organizational Innovation and Employee Creativity: Evidence from Jakarta-Based Retail Export SMEs*. International Student Colloquium Collaboration. **Best Paper Award, Human Resource Track.**
