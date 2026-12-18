@@ -1,7 +1,7 @@
 # Israfil Munna
 
 **Management Researcher**  
-Human Resource Management · AI Adoption · Leadership · Employee Engagement
+Human Resource · AI Adoption · Leadership · Employee Engagement · Organizational Behavior
 
 <table>
   <tbody>
@@ -48,10 +48,11 @@ This study examines whether perceived organizational support helps explain the l
 
 ## Research agenda
 
-1. **Human Resource Management.** How do digital HR practices and organizational support shape employee experiences?
+1. **Human Resource.** How do digital HR practices and organizational support shape employee experiences?
 2. **AI Adoption.** What helps employees feel ready to use AI, and how do they decide when to trust its recommendations?
 3. **Leadership.** How do leaders build trust and support judgment in remote and AI-enabled work?
 4. **Employee Engagement.** How do leadership and HR practices relate to engagement as work changes?
+5. **Organizational Behavior.** How do trust and psychological safety shape collaboration in remote and AI-enabled work?
 
 ## Methods
 
