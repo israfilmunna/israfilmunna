@@ -2,9 +2,11 @@
 
 [← Research portfolio](README.md) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=60781126500) · [Google Scholar](https://scholar.google.com/citations?user=hfNSEOEAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0007-4544-6769) · [LinkedIn](https://www.linkedin.com/in/israfilmunna/)
 
-The eight peer-reviewed journal articles listed in my CV, grouped by journal issue year (or online publication year for advance articles). Conference work is listed separately.
+The nine published peer-reviewed journal articles listed in my CV, grouped by journal issue year (or online publication year for advance articles). Conference work is listed separately.
 
 ## Journal articles · 2026
+
+- Munna, I. [Beyond human capital: The incremental predictive value of working conditions and employer characteristics for employee earnings in Indonesia](https://doi.org/10.56578/jimd050402). *Journal of Intelligent Management Decision, 5*(4), 290–300.
 
 - Munna, I., Udin, U., Qamari, I. N., & Ogueri, D. I. [The practice of Islamic spiritual leadership in Bangladeshi organizations: A qualitative inquiry](https://doi.org/10.1177/01672533261498592). *Human Systems Management*. Advance online publication.
 - Munna, I., Ogueri, D. I., Sukumaran, S., & Udin, U. [Leadership perception in remote work environments and implications for decent work: An inductive qualitative study in Indonesia](https://doi.org/10.56578/jemse050306). *Journal of Engineering Management and Systems Engineering, 5*(3), 377–401.
@@ -20,9 +22,16 @@ The eight peer-reviewed journal articles listed in my CV, grouped by journal iss
 
 ## Accepted manuscripts
 
-Three manuscripts have been accepted for publication. They are not counted among the eight published articles. [See the accepted manuscripts on my academic website](https://israfilmunna.github.io/#accepted-manuscripts).
+Four manuscripts have been accepted for publication. They are not counted among the nine published articles. [See the accepted manuscripts on my academic website](https://israfilmunna.github.io/#accepted-manuscripts).
 
-- Munna, I. *From responsible AI governance to employee AI use integration: The mediating role of trust in AI and the boundary role of digital leadership in Indonesian universities.* [Journal of Organizations, Technology, and Entrepreneurship](https://www.acadlore.com/journals/jote). In production (pending layout).
+- Munna, I. *Responsible AI governance and employee AI use integration: The roles of trust and digital leadership in Indonesian universities.* [Journal of Organizations, Technology, and Entrepreneurship](https://www.acadlore.com/journals/jote). In production.
+- Udin, U., Munna, I., Bhandari, P., & Sukumaran, S. *Sustainable leadership and digital transformation for advancing sustainable entrepreneurship.* APTISI Transactions on Technopreneurship. Accepted for publication.
+- Udin, U., Munna, I., Ogueri, D. I., & Dananjoyo, R. *Perceived sustainable local leadership and community circular waste-management performance for sustainable development: The serial mediating roles of collaborative governance and environmental participation.* Business: Theory and Practice. Accepted for publication.
+- Udin, U., Sukumaran, S., Bhandari, P., & Munna, I. *Green transformational leadership and environmental performance in Indonesian manufacturing: Green knowledge sharing and green innovation pathways toward SDG 9 and SDG 12.* International Journal of Sustainable Development and Planning. Accepted for publication.
+
+## Research pipeline
+
+As of December 2026, 11 manuscripts are in peer review and one manuscript is in preparation. They are not included in the publication or acceptance counts.
 
 ## Conference presentation
 
