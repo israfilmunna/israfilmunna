@@ -1,7 +1,7 @@
 # Israfil Munna
 
 **Management Researcher**  
-Human Resource · AI Adoption · Leadership · Employee Engagement · Organizational Behavior
+Human Resource Management · AI Adoption · Digital Leadership · Employee Engagement · Human–AI Collaboration · Organizational Behavior
 
 <table>
   <tbody>
@@ -16,13 +16,18 @@ Human Resource · AI Adoption · Leadership · Employee Engagement · Organizati
 
 [Academic website](https://israfilmunna.github.io/) · [Academic CV](https://israfilmunna.github.io/#about) · [Instagram](https://www.instagram.com/israfil_munna2026/)
 
-I study how organizations adopt AI and how leadership and HR practices shape employee experiences. My work spans SMEs, higher education, and remote work in Bangladesh and Indonesia.
+I study how leadership, responsible AI governance, and HR practices shape employee trust, digital readiness, human–AI collaboration, and organizational performance. My work spans SMEs, higher education, and remote work in Bangladesh and Indonesia. I am pursuing fully funded doctoral opportunities in Management.
 
-**[8 published journal articles](PUBLICATIONS.md) · [3 accepted manuscripts](PUBLICATIONS.md#accepted-manuscripts)**
+**[9 published journal articles](PUBLICATIONS.md) · [4 accepted manuscripts](PUBLICATIONS.md#accepted-manuscripts) · 11 manuscripts in peer review**
 
 [Featured work](#featured-work) · [Research agenda](#research-agenda) · [Methods](#methods) · [Academic service](#academic-service--recognition) · [Publication list](https://github.com/israfilmunna/israfilmunna/blob/main/PUBLICATIONS.md)
 
 ## Featured work
+
+### What adds predictive value for employee earnings beyond human capital?
+**Explainable machine learning · Indonesia**  
+My single-authored study examines the incremental predictive value of working conditions and employer characteristics using IFLS data.  
+[*Journal of Intelligent Management Decision* · Read the paper](https://doi.org/10.56578/jimd050402)
 
 ### How does employee readiness shape AI adoption in SMEs?
 **Quantitative study · Bangladesh**  
@@ -44,9 +49,12 @@ My co-authors and I synthesized research on digital leadership, human–AI colla
 This study examines whether perceived organizational support helps explain the link between electronic HRM and employee engagement in private universities.  
 [*Human Resources Management and Services* · Read the paper](https://doi.org/10.18282/hrms5872)
 
-[Browse all eight journal articles from my CV and their DOI links →](https://github.com/israfilmunna/israfilmunna/blob/main/PUBLICATIONS.md)
+[Browse all nine journal articles from my CV and their DOI links →](https://github.com/israfilmunna/israfilmunna/blob/main/PUBLICATIONS.md)
 
 ## Research agenda
+
+**Primary interests:** Digital Leadership, AI Adoption, Employee Engagement, and Human–AI Collaboration.  
+**Secondary interests:** Organizational Behavior & HRM, Higher Education Management, and Organizational Innovation.
 
 1. **Human Resource.** How do digital HR practices and organizational support shape employee experiences?
 2. **AI Adoption.** What helps employees feel ready to use AI, and how do they decide when to trust its recommendations?
@@ -60,17 +68,23 @@ This study examines whether perceived organizational support helps explain the l
 | :--- | :--- |
 | Quantitative | Questionnaire design, measurement validation, mediation, and PLS-SEM · SmartPLS, SPSS, and R |
 | Qualitative | Semi-structured interview design, coding, and thematic analysis |
-| Evidence synthesis | PRISMA 2020 systematic reviews and bibliometric mapping · VOSviewer |
+| Evidence synthesis | PRISMA 2020 systematic reviews, bibliometric mapping, co-citation analysis · VOSviewer |
+| Explainable machine learning | ANN, SHAP, statistical reporting and visualization |
+| Research quality | Data screening, questionnaire development, DOI verification, reproducible reporting and manuscript revision |
 
 ## Academic service & recognition
 
-- **Research leadership:** Director of Research and Professional Development, International Students Association at Universitas Muhammadiyah Yogyakarta. Coordinated the 2026 ISA International Research Bootcamp.
+- **Research leadership:** Director of Research and Professional Development, International Students Association at Universitas Muhammadiyah Yogyakarta (October 2025–October 2026). Coordinated the 2026 ISA International Research Bootcamp.
 - **Peer review:** Reviewer for the *International Journal of Education and Practice* and the *Asian Journal of Interdisciplinary Research* (2026).
 - **Best Paper Award, Human Resource Track:** International Student Colloquium Collaboration (2025), for co-authored work on transformational leadership, innovation, and employee creativity in Jakarta retail-export SMEs.
 
 ## Academic background & collaboration
 
-**Master of Management (Human Resource Management)** · Universitas Muhammadiyah Yogyakarta, Indonesia. Academic requirements completed with a full scholarship.  
-**BA (Hons), English Language and Literature** · Asian University of Bangladesh, Bangladesh
+**Master of Management (Human Resource Management)** · Universitas Muhammadiyah Yogyakarta, Indonesia. Fully funded scholarship; CGPA 3.92/4.00. Thesis defense and all academic requirements completed November 2026; degree certificate expected April 2027.  
+**BA (Hons), English Language and Literature** · Asian University of Bangladesh, Bangladesh (2019–2023; CGPA 3.71/4.00, 132 credit hours).
 
-I welcome conversations about doctoral research and collaboration across these four areas. [Connect on LinkedIn](https://www.linkedin.com/in/israfilmunna/).
+**Academic collaboration:** Research collaborator with Dr. Udin Udin (UMY) on leadership, organizational behavior, AI adoption, human–AI collaboration, and higher education management.
+
+**Additional experience:** Assistant English Teacher, Education Prime School, Dhaka (January 2021–December 2023). International academic programs at UIN Walisongo, Universitas Andalas, UNNES, and UGM (2026).
+
+I welcome conversations about doctoral research and collaboration across these research areas. [Connect on LinkedIn](https://www.linkedin.com/in/israfilmunna/).
